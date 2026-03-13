@@ -1,0 +1,30 @@
+<html>
+<head>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<h2>Student Report</h2>
+
+<table border="1">
+
+<tr>
+<th>ID</th>
+<th>Name</th>
+<th>Total</th>
+<th>Grade</th>
+</tr>
+
+{% for s in students %}
+
+<tr>
+<td>{{s[0]}}</td>
+<td>{{s[1]}}</td>
+<td>{{s[5]}}</td>
+<td>{{s[6]}}</td>
+</tr>
+
+{% endfor %}
+
+</table>
+</body>
+</html>
